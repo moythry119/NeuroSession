@@ -2,9 +2,7 @@
 
 **NeuroSession** is a data management platform built for clinical and psychological research teams working with hypnosis, virtual reality, and EEG. It replaces scattered spreadsheets with a single structured workspace where a research team can record participant baseline data, document experimental session outcomes, and track study progress.
 
-It was built for the **GIGA Consciousness Lab** (University of Liège) to support the **SMARTHY-II** study, which compares Virtual Reality Hypnosis (VRH) against traditional hypnosis (HYP) using resting-state EEG, but the data model and workflow are generic enough to support other hypnosis/VR research protocols.
-
-**Live demo:** [neurosession-app-production.up.railway.app](https://neurosession-app-production.up.railway.app)
+It's an independent project inspired by the design of **SMARTHY-II**, a BIOWIN-funded study at GIGA Consciousness Lab (University of Liège) comparing Virtual Reality Hypnosis (VRH) against traditional hypnosis (HYP) using resting-state EEG. NeuroSession is not an official tool of GIGA Consciousness Lab, the University of Liège, or BIOWIN — the data model and workflow are just modeled on that study's structure, and are generic enough to support other hypnosis/VR research protocols.
 
 ---
 
@@ -178,7 +176,7 @@ The app is served at **http://localhost:8080** — the static frontend and REST 
 ```bash
 curl -X POST http://localhost:8080/api/auth/register \
   -H "Content-Type: application/json" \
-  -d '{"firstName":"Jane","lastName":"Doe","email":"jane@uliege.be","password":"changeme","role":"RESEARCHER"}'
+  -d '{"firstName":"Jane","lastName":"Doe","email":"jane@example.com","password":"changeme","role":"RESEARCHER"}'
 ```
 
 Then sign in from the browser at `http://localhost:8080`.
@@ -243,5 +241,5 @@ neurosession/
 
 ## Credits
 
-- **Study supervision**: Dr. Audrey Vanhaudenhuyse — GIGA Consciousness Lab, University of Liège
 - **Development**: Moythry Manir Samia
+- **Inspiration**: SMARTHY-II, a BIOWIN-funded study at GIGA Consciousness Lab, University of Liège. NeuroSession is an independent project and is not officially affiliated with or endorsed by that lab, the university, or BIOWIN.
